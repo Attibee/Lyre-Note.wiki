@@ -18,3 +18,4 @@ console.log(myNote.transpose(2).toString()); //outputs C#
 
 ### API
 
+<table><tr><td>test</td><td>yup</td></tr></table>
