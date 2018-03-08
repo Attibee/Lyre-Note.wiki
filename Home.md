@@ -15,3 +15,6 @@ var myNote = new Note('B');
 
 console.log(myNote.transpose(2).toString()); //outputs C#
 ```
+
+### API
+
