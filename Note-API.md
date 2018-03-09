@@ -20,8 +20,10 @@ Sets the note from a string. Case insensitive.
 **getFlat(  )** &rarr; {string}
 
 Returns the flat representation of the note.    
-\      
-\  
+      
+     
+      
+     
 **getSharp(  )** &rarr; {string}
 
 Returns the sharp representation of the note.
