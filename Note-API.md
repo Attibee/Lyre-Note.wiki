@@ -21,6 +21,7 @@ Sets the note from a string. Case insensitive.
 
 Returns the flat representation of the note.    
       
+
 **getSharp(  )** &rarr; {string}
 
 Returns the sharp representation of the note.
