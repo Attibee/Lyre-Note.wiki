@@ -8,3 +8,9 @@ Sets the note from a string. Case insensitive.
 
 Sets the note from a string. Case insensitive.
 
+**Params:**
+
+|name|type|description|
+|-|-|-|
+
+
