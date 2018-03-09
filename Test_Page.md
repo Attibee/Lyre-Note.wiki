@@ -1,8 +1,8 @@
-## Note( note )
+# Note( note )
 
 Sets the note from a string. Case insensitive.
 
-## Constructor
+# Constructor
 
 ### new Note( note )
 
@@ -15,7 +15,7 @@ Sets the note from a string. Case insensitive.
 | note | string | Case insensitive note string such as C, Ab and G#. |
 
 
-## Methods
+# Methods
 
 **getFlat(  )**
 
