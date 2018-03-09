@@ -1,10 +1,10 @@
-## **Note( note )
+## **Note( note )**
 
 Sets the note from a string. Case insensitive.
 
 ## Constructor
 
-### new **Note( note )
+### new **Note( note )**
 
 Sets the note from a string. Case insensitive.
 
@@ -70,7 +70,7 @@ Checks if a note is valid. Case sensitive.
 | note | string | String representation of a note, such as C, Ab and G#. |
 
 
-**setNote( note )
+**setNote( note )**
 
 Sets the note from a string. Case insensitive.
 
