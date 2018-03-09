@@ -1,8 +1,8 @@
-# Note( note )
+## Note( note )
 
 Sets the note from a string. Case insensitive.
 
-# Constructor
+## Constructor
 
 ### new Note( note )
 
@@ -15,21 +15,21 @@ Sets the note from a string. Case insensitive.
 | note | string | Case insensitive note string such as C, Ab and G#. |
 
 
-# Methods
+## Methods
 
-**getFlat(  )**
+**getFlat(  )&rarr;**
 
 Returns the flat representation of the note.
 
 
 
-**getSharp(  )**
+**getSharp(  )&rarr;**
 
 Returns the sharp representation of the note.
 
 
 
-**getTransposition( halfSteps )**
+**getTransposition( halfSteps )&rarr;**
 
 Gets a new Note transposed to the specificed half steps. If the current
 note is flat, it returns flat, otherwise sharp is returned.
@@ -41,25 +41,25 @@ note is flat, it returns flat, otherwise sharp is returned.
 | halfSteps | int | The amount of half steps. Negative numbers transpose down, positives transpose up. |
 
 
-**isFlat(  )**
+**isFlat(  )&rarr;**
 
 Returns true if note is flat.
 
 
 
-**isNatural(  )**
+**isNatural(  )&rarr;**
 
 Returns true if the note is natural, ie it has no sharps or flats.
 
 
 
-**isSharp(  )**
+**isSharp(  )&rarr;**
 
 Returns true if the note is sharp.
 
 
 
-**isValid( note )**
+**isValid( note )&rarr;**
 
 Checks if a note is valid. Case sensitive.
 
@@ -81,13 +81,13 @@ Sets the note from a string. Case insensitive.
 | note | string | Case insensitive note string such as C, Ab and G#. |
 
 
-**toString(  )**
+**toString(  )&rarr;**
 
 Converst the Note to its string.
 
 
 
-**transpose( halfSteps )**
+**transpose( halfSteps )&rarr;**
 
 Transposes the current note to the specified half steps. If the current
 note is flat, it returns flat, otherwise sharp is returned.
