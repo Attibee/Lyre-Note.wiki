@@ -1,10 +1,10 @@
-## Note( note )
+## **Note( note )
 
 Sets the note from a string. Case insensitive.
 
 ## Constructor
 
-### new Note( note )
+### new **Note( note )
 
 Sets the note from a string. Case insensitive.
 
@@ -17,19 +17,19 @@ Sets the note from a string. Case insensitive.
 
 ## Methods
 
-**getFlat(  )** &rarr; {string}
+**getFlat(  ) &rarr; {string}
 
 Returns the flat representation of the note.
 
 
 
-**getSharp(  ) &rarr; {string}**
+**getSharp(  ) &rarr; {string}
 
 Returns the sharp representation of the note.
 
 
 
-**getTransposition( halfSteps ) &rarr; {Note}**
+**getTransposition( halfSteps ) &rarr; {Note}
 
 Gets a new Note transposed to the specificed half steps. If the current
 note is flat, it returns flat, otherwise sharp is returned.
@@ -41,25 +41,25 @@ note is flat, it returns flat, otherwise sharp is returned.
 | halfSteps | int | The amount of half steps. Negative numbers transpose down, positives transpose up. |
 
 
-**isFlat(  ) &rarr; {Boolean}**
+**isFlat(  ) &rarr; {Boolean}
 
 Returns true if note is flat.
 
 
 
-**isNatural(  ) &rarr; {boolean}**
+**isNatural(  ) &rarr; {boolean}
 
 Returns true if the note is natural, ie it has no sharps or flats.
 
 
 
-**isSharp(  ) &rarr; {Boolean}**
+**isSharp(  ) &rarr; {Boolean}
 
 Returns true if the note is sharp.
 
 
 
-**isValid( note ) &rarr; {boolean}**
+**isValid( note ) &rarr; {boolean}
 
 Checks if a note is valid. Case sensitive.
 
@@ -70,7 +70,7 @@ Checks if a note is valid. Case sensitive.
 | note | string | String representation of a note, such as C, Ab and G#. |
 
 
-**setNote( note )**
+**setNote( note )
 
 Sets the note from a string. Case insensitive.
 
@@ -81,13 +81,13 @@ Sets the note from a string. Case insensitive.
 | note | string | Case insensitive note string such as C, Ab and G#. |
 
 
-**toString(  ) &rarr; {String}**
+**toString(  ) &rarr; {String}
 
 Converst the Note to its string.
 
 
 
-**transpose( halfSteps ) &rarr; {Note}**
+**transpose( halfSteps ) &rarr; {Note}
 
 Transposes the current note to the specified half steps. If the current
 note is flat, it returns flat, otherwise sharp is returned.
