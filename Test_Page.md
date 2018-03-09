@@ -10,8 +10,8 @@ Sets the note from a string. Case insensitive.
 
 **Params:**
 
-|name| type|description|
-|---|---|---|
+| name | type | description |
+| --- | --- | --- |
 | note | note | Case insensitive note string such as C, Ab and G#. |
 
 
