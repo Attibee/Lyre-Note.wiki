@@ -38,8 +38,7 @@ note is flat, it returns flat, otherwise sharp is returned.
 
 | name | type | description |
 | --- | --- | --- |
-| halfSteps | int | The amount of half steps. Negative numbers
-transpose down, positives transpose up. |
+| halfSteps | int | The amount of half steps. Negative numbers transpose down, positives transpose up. |
 
 
 **isFlat(  )**
@@ -97,7 +96,6 @@ note is flat, it returns flat, otherwise sharp is returned.
 
 | name | type | description |
 | --- | --- | --- |
-| halfSteps | integer | The amount of half steps. Negative numbers
-transpose down, positives transpose up. |
+| halfSteps | integer | The amount of half steps. Negative numbers transpose down, positives transpose up. |
 
 
