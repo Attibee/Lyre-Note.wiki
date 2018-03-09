@@ -17,7 +17,7 @@ Sets the note from a string. Case insensitive.
 
 ## Methods
 
-** getFlat(  ) **
+**getFlat(  )**
 
 Returns the flat representation of the note.
 
