@@ -21,7 +21,7 @@ Sets the note from a string. Case insensitive.
 
 # Methods
 
-[test](### getFlat(  ) &rarr; {string})
+[### getFlat(  ) &rarr; {string}](#test)
 
 Returns the flat representation of the note.
 
