@@ -1,10 +1,10 @@
-## **Note( note )**
+# Note( note )
 
 Sets the note from a string. Case insensitive.
 
-## Constructor
+# Constructor
 
-### new **Note( note )**
+### new Note( note )
 
 Sets the note from a string. Case insensitive.
 
@@ -15,9 +15,13 @@ Sets the note from a string. Case insensitive.
 | note | string | Case insensitive note string such as C, Ab and G#. |
 
 
-## Methods
+> **Line:** Note.js, line 12
 
-**getFlat(  )** &rarr; {string}
+
+
+# Methods
+
+### getFlat(  ) &rarr; {string}
 
 Returns the flat representation of the note.
 
@@ -27,7 +31,13 @@ The flat note.
 
 
 
-**getSharp(  )** &rarr; {string}
+
+
+> **Line:** Note.js, line 88
+
+
+
+### getSharp(  ) &rarr; {string}
 
 Returns the sharp representation of the note.
 
@@ -37,7 +47,13 @@ The sharp note.
 
 
 
-**getTransposition( halfSteps )** &rarr; {Note}
+
+
+> **Line:** Note.js, line 98
+
+
+
+### getTransposition( halfSteps ) &rarr; {Note}
 
 Gets a new Note transposed to the specificed half steps. If the current
 note is flat, it returns flat, otherwise sharp is returned.
@@ -54,7 +70,13 @@ else sharp is returned.
 | name | type | description |
 | --- | --- | --- |
 | halfSteps | int | The amount of half steps. Negative numbers transpose down, positives transpose up. |
-**isFlat(  )** &rarr; {Boolean}
+
+
+> **Line:** Note.js, line 119
+
+
+
+### isFlat(  ) &rarr; {Boolean}
 
 Returns true if note is flat.
 
@@ -64,7 +86,13 @@ True if the note is flat.
 
 
 
-**isNatural(  )** &rarr; {boolean}
+
+
+> **Line:** Note.js, line 70
+
+
+
+### isNatural(  ) &rarr; {boolean}
 
 Returns true if the note is natural, ie it has no sharps or flats.
 
@@ -74,7 +102,13 @@ true if no sharps or flats, else false.
 
 
 
-**isSharp(  )** &rarr; {Boolean}
+
+
+> **Line:** Note.js, line 108
+
+
+
+### isSharp(  ) &rarr; {Boolean}
 
 Returns true if the note is sharp.
 
@@ -84,7 +118,13 @@ True if the note is sharp.
 
 
 
-**isValid( note )** &rarr; {boolean}
+
+
+> **Line:** Note.js, line 62
+
+
+
+### isValid( note ) &rarr; {boolean}
 
 Checks if a note is valid. Case sensitive.
 
@@ -99,7 +139,13 @@ True if the note is valid, else false.
 | name | type | description |
 | --- | --- | --- |
 | note | string | String representation of a note, such as C, Ab and G#. |
-**setNote( note )**
+
+
+> **Line:** Note.js, line 80
+
+
+
+### setNote( note )
 
 Sets the note from a string. Case insensitive.
 
@@ -110,7 +156,13 @@ Sets the note from a string. Case insensitive.
 | name | type | description |
 | --- | --- | --- |
 | note | string | Case insensitive note string such as C, Ab and G#. |
-**toString(  )** &rarr; {String}
+
+
+> **Line:** Note.js, line 45
+
+
+
+### toString(  ) &rarr; {String}
 
 Converst the Note to its string.
 
@@ -120,7 +172,13 @@ The note string.
 
 
 
-**transpose( halfSteps )** &rarr; {Note}
+
+
+> **Line:** Note.js, line 152
+
+
+
+### transpose( halfSteps ) &rarr; {Note}
 
 Transposes the current note to the specified half steps. If the current
 note is flat, it returns flat, otherwise sharp is returned.
@@ -136,3 +194,9 @@ Returns self.
 | name | type | description |
 | --- | --- | --- |
 | halfSteps | integer | The amount of half steps. Negative numbers transpose down, positives transpose up. |
+
+
+> **Line:** Note.js, line 142
+
+
+
