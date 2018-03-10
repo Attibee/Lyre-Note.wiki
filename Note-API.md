@@ -17,11 +17,13 @@ Sets the note from a string. Case insensitive.
 
 ## Methods
 
->**getFlat(  )** &rarr; {string}
+**getFlat(  )** &rarr; {string}
 
 Returns the flat representation of the note.
 
-**Returns** {string}
+**Returns:**
+
+The flat note.
 
 
 
@@ -29,7 +31,9 @@ Returns the flat representation of the note.
 
 Returns the sharp representation of the note.
 
-**Returns** {string}
+**Returns:**
+
+The sharp note.
 
 
 
@@ -38,7 +42,10 @@ Returns the sharp representation of the note.
 Gets a new Note transposed to the specificed half steps. If the current
 note is flat, it returns flat, otherwise sharp is returned.
 
-**Returns** {Note}
+**Returns:**
+
+If the current note is flat, it will return a flat note,
+else sharp is returned.
 
 
 
@@ -51,7 +58,9 @@ note is flat, it returns flat, otherwise sharp is returned.
 
 Returns true if note is flat.
 
-**Returns** {Boolean}
+**Returns:**
+
+True if the note is flat.
 
 
 
@@ -59,7 +68,9 @@ Returns true if note is flat.
 
 Returns true if the note is natural, ie it has no sharps or flats.
 
-**Returns** {boolean}
+**Returns:**
+
+true if no sharps or flats, else false.
 
 
 
@@ -67,7 +78,9 @@ Returns true if the note is natural, ie it has no sharps or flats.
 
 Returns true if the note is sharp.
 
-**Returns** {Boolean}
+**Returns:**
+
+True if the note is sharp.
 
 
 
@@ -75,7 +88,9 @@ Returns true if the note is sharp.
 
 Checks if a note is valid. Case sensitive.
 
-**Returns** {boolean}
+**Returns:**
+
+True if the note is valid, else false.
 
 
 
@@ -99,7 +114,9 @@ Sets the note from a string. Case insensitive.
 
 Converst the Note to its string.
 
-**Returns** {String}
+**Returns:**
+
+The note string.
 
 
 
@@ -108,7 +125,9 @@ Converst the Note to its string.
 Transposes the current note to the specified half steps. If the current
 note is flat, it returns flat, otherwise sharp is returned.
 
-**Returns** {Note}
+**Returns:**
+
+Returns self.
 
 
 
