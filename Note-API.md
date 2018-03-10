@@ -1,6 +1,6 @@
 # Note( note )
 
-Sets the note from a string. Case insensitive.
+Handles the creation and manipulation of Western music notes.
 
 # Constructor
 
