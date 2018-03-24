@@ -1,21 +1,30 @@
-### Description
+# Lyre Note
 
-Lyre Note is a library for creating and manipulating Western music notes. Methods for transposing, converting sharps and flats and normalizing note names are included.
+Utilities for validating and creating music notes.
 
-### Installation
+## Installation
 
 `npm install @lyre/note`
 
-### Basic Usage
+## Usage
 
 ```javascript
 var Note = require('@lyre/note');
 
-var myNote = new Note('B');
+//create a note
+var myNote = new Note('Db');
 
-console.log(myNote.transpose(2).toString()); //outputs C#
+myNote.getSharp(); //return C#
+myNote.transpose(2); //transposes a whole step up to Eb
+myNote.transpose(-2); //transposes a whole step down to B
 ```
 
-### API
+## API
 
-<table><tr><td>test</td><td>yup</td></tr></table>
+[Visit the API documentation.](https://github.com/Attibee/Lyre-Note/wiki/Note-API)
+
+## Test
+
+From the root directory
+
+`npm run test`
