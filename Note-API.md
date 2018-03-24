@@ -1,6 +1,6 @@
 # Note( note )
 
-Handles the creation and manipulation of Western music notes.
+Handles the creation and manipulationg of Western music notes.
 
 # Constructor
 
@@ -15,13 +15,12 @@ Sets the note from a string. Case insensitive.
 | note | string | Case insensitive note string such as C, Ab and G#. |
 
 
-> **Line:** Note.js, line 12
+> **Line:** Note.js, line 14
 
 
 
 # Methods
 
-[](#getFlat)
 ### getFlat(  ) &rarr; {string}
 
 Returns the flat representation of the note.
@@ -34,7 +33,23 @@ The flat note.
 
 
 
-> **Line:** Note.js, line 88
+> **Line:** Note.js, line 94
+
+
+
+### getOctave(  ) &rarr; {integer}
+
+Gets the note's octave.
+
+**Returns:**
+
+The octave integer, such as C4 for middle C.
+
+
+
+
+
+> **Line:** Note.js, line 59
 
 
 
@@ -50,7 +65,7 @@ The sharp note.
 
 
 
-> **Line:** Note.js, line 98
+> **Line:** Note.js, line 104
 
 
 
@@ -73,7 +88,7 @@ else sharp is returned.
 | halfSteps | int | The amount of half steps. Negative numbers transpose down, positives transpose up. |
 
 
-> **Line:** Note.js, line 119
+> **Line:** Note.js, line 125
 
 
 
@@ -89,7 +104,7 @@ True if the note is flat.
 
 
 
-> **Line:** Note.js, line 70
+> **Line:** Note.js, line 75
 
 
 
@@ -105,7 +120,7 @@ true if no sharps or flats, else false.
 
 
 
-> **Line:** Note.js, line 108
+> **Line:** Note.js, line 114
 
 
 
@@ -121,7 +136,7 @@ True if the note is sharp.
 
 
 
-> **Line:** Note.js, line 62
+> **Line:** Note.js, line 67
 
 
 
@@ -142,7 +157,7 @@ True if the note is valid, else false.
 | note | string | String representation of a note, such as C, Ab and G#. |
 
 
-> **Line:** Note.js, line 80
+> **Line:** Note.js, line 85
 
 
 
@@ -159,7 +174,24 @@ Sets the note from a string. Case insensitive.
 | note | string | Case insensitive note string such as C, Ab and G#. |
 
 
-> **Line:** Note.js, line 45
+> **Line:** Note.js, line 23
+
+
+
+### setOctave( n )
+
+Sets the nth octave of the note.
+
+
+
+**Params:**
+
+| name | type | description |
+| --- | --- | --- |
+| n | integer | The octave integer, such as C4 for middle C. |
+
+
+> **Line:** Note.js, line 51
 
 
 
@@ -175,7 +207,7 @@ The note string.
 
 
 
-> **Line:** Note.js, line 152
+> **Line:** Note.js, line 158
 
 
 
@@ -197,7 +229,7 @@ Returns self.
 | halfSteps | integer | The amount of half steps. Negative numbers transpose down, positives transpose up. |
 
 
-> **Line:** Note.js, line 142
+> **Line:** Note.js, line 148
 
 
 
